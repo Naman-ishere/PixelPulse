@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+span.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 3rem;
+  font-size: clamp(1.75rem, 4vw + 0.8rem, 3rem);
+  /* ! Remember this clamp function 
+     ! -> Use case => clamp( minimum, preferred, maximum ) <- It changes the value according to the screen width smoothly, its a math function so we can use it anywhere, I will use it in search box myself to actually understand how it works. 
+  ! */
+}
+
+#title-text {
+  text-align: center;
+}
+
+#search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: 7rem;
+  gap: 18px;
+}
+
+.search-box {
+  font-size: 1.4rem;
+  width: 20rem;
+  height: 3rem;
+  padding-inline: 24px;
+  border-radius: 1.5em;
+}
+
+.search-btn {
+  width:5rem;
+  height: 3rem;
+  font-size: 1.2rem;
+  border-radius: 1.1em;
+}
